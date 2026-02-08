@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [
     react(),
     federation({
-      name: "shell",
+      name: "shellMFE",
       remotes: {
         authMFE: "https://anupsubedi.github.io/auth-mfe/assets/remoteEntry.js",
         productsMFE:
@@ -22,7 +22,7 @@ export default defineConfig({
       ],
     }),
   ],
-  base: "/",
+  base: "/shell-mfe/",
   server: { port: 3000 },
   build: {
     target: "esnext",
